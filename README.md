@@ -40,3 +40,7 @@
 [Praktikum 9 - Blender Fundamental & 3D Modeling](https://github.com/GresCea/GresCea.github.io/tree/main/praktikum-blender-09)
 
 ![Screenshot](praktikum-blender-09/Screenshot.png)
+
+[Praktikum 10 - Blender Materials, UV & Texturing](https://github.com/GresCea/GresCea.github.io/tree/main/praktikum-blender-10)
+
+![Screenshot](praktikum-blender-10/Screenshot.png)

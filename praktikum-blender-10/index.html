@@ -1,0 +1,1251 @@
+<html lang="id" data-theme="dark"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07111f">
+    <title>Grafika Komputer — Learning Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0..1" rel="stylesheet">
+    <script type="module" crossorigin="" src="./assets/index-DjSVSkxY.js"></script>
+    <link rel="stylesheet" crossorigin="" href="./assets/index-Dj1fUpLe.css">
+  </head>
+  <body>
+    <div id="root"><div class="app-shell background-image-enabled"><header class="topbar"><button class="icon-button menu-button" aria-label="Toggle sidebar"><span class="material-symbols-rounded icon">menu</span></button><button class="brand"><span class="brand-mark">✦</span><span><b>Grafika</b> Komputer <small>LEARNING HUB</small></span></button><div class="topbar-actions"><label class="search-box"><span class="material-symbols-rounded icon">search</span><input placeholder="Cari materi..." value=""></label><button class="icon-button theme-toggle" aria-label="Ganti tema"><span class="material-symbols-rounded icon">light_mode</span></button><button class="icon-button background-toggle" aria-label="Toggle background image" title="Matikan background image"><span class="material-symbols-rounded icon">wallpaper</span></button></div></header><div class="body-layout sidebar-collapsed"><aside class="sidebar collapsed"><div class="sidebar-label">NAVIGASI KULIAH</div><button class="nav-item "><span class="material-symbols-rounded icon">dashboard</span><span>Beranda</span></button><div class="sidebar-label meetings-label">MATERI</div><button class="nav-item " title="Rencana Pembelajaran Semester"><span class="nav-number">RPS</span><span class="nav-label">Rencana Pembelajaran Semester</span></button><button class="nav-item " title="Informasi Awal"><span class="nav-number">00</span><span class="nav-label">Informasi Awal</span></button><button class="nav-item " title="Pengenalan Grafika Komputer"><span class="nav-number">01</span><span class="nav-label">Pertemuan 1</span></button><button class="nav-item " title="WebGL Fundamental"><span class="nav-number">02</span><span class="nav-label">Pertemuan 2</span></button><button class="nav-item " title="Transformasi &amp; Sistem Koordinat"><span class="nav-number">03</span><span class="nav-label">Pertemuan 3</span></button><button class="nav-item " title="Kamera dan Proyeksi 3D"><span class="nav-number">04</span><span class="nav-label">Pertemuan 4</span></button><button class="nav-item " title="Lighting, Shading &amp; Texture"><span class="nav-number">05</span><span class="nav-label">Pertemuan 5</span></button><button class="nav-item " title="Introduction to Three.js"><span class="nav-number">06</span><span class="nav-label">Pertemuan 6</span></button><button class="nav-item " title="Three.js Interactive 3D"><span class="nav-number">07</span><span class="nav-label">Pertemuan 7</span></button><button class="nav-item " title="Evaluasi Tengah Semester"><span class="nav-number">08</span><span class="nav-label">Pertemuan 8</span></button><button class="nav-item " title="Blender Fundamental 3D Modeling"><span class="nav-number">09</span><span class="nav-label">Pertemuan 9</span></button><button class="nav-item active" title="Blender Materials, UV &amp; Texturing"><span class="nav-number">10</span><span class="nav-label">Pertemuan 10</span></button><button class="nav-item " title="Blender Lighting, Camera &amp; Rendering"><span class="nav-number">11</span><span class="nav-label">Pertemuan 11</span></button><button class="nav-item " title="Unity URP"><span class="nav-number">12</span><span class="nav-label">Pertemuan 12</span></button><button class="nav-item " title="Unity Lighting &amp; Post-Processing"><span class="nav-number">13</span><span class="nav-label">Pertemuan 13</span></button><button class="nav-item " title="Unity Shader Graph"><span class="nav-number">14</span><span class="nav-label">Pertemuan 14</span></button><button class="nav-item " title="VFX, Particle &amp; Optimization"><span class="nav-number">15</span><span class="nav-label">Pertemuan 15</span></button><button class="nav-item " title="UAS / Final Project"><span class="nav-number">16</span><span class="nav-label">Pertemuan 16</span></button></aside><main class="main-content"><div class="content-page"><div class="breadcrumbs"><button>Beranda</button><span>/</span><b>Pertemuan 10</b></div><div class="page-title-row"><div><span class="eyebrow">PERTEMUAN 10</span><h1>Blender Materials, UV &amp; Texturing</h1><p>Material, UV, dan tekstur</p></div><div class="view-toggle content-mode-toggle"><button class=""><span class="material-symbols-rounded icon">auto_stories</span> Slide</button><button class="selected"><span class="material-symbols-rounded icon">terminal</span> Praktikum</button></div></div><div class="practical-layout"><aside class="outline"><div class="outline-title"><span class="material-symbols-rounded icon">format_list_bulleted</span> OUTLINE</div><a href="#modul-praktikum-grafika-komputer-pertemuan-10" class="level-one">Modul Praktikum Grafika Komputer --- Pertemuan 10</a><a href="#blender-materials-uv-texturing" class="">Blender Materials, UV &amp; Texturing</a><a href="#1-deskripsi-praktikum" class="level-one">1. Deskripsi Praktikum</a><a href="#2-capaian-praktikum" class="level-one">2. Capaian Praktikum</a><a href="#3-asset-yang-digunakan" class="level-one">3. Asset yang Digunakan</a><a href="#4-konsep-geometry-vs-surface-appearance" class="level-one">4. Konsep: Geometry vs Surface Appearance</a><a href="#5-persiapan-file" class="level-one">5. Persiapan File</a><a href="#6-backup-sebelum-uv" class="level-one">6. Backup Sebelum UV</a><a href="#7-pemeriksaan-model" class="level-one">7. Pemeriksaan Model</a><a href="#8-apply-scale" class="level-one">8. Apply Scale</a><a href="#9-periksa-normal" class="level-one">9. Periksa Normal</a><a href="#10-workspace-untuk-uv" class="level-one">10. Workspace untuk UV</a><a href="#11-apa-itu-uv-mapping" class="level-one">11. Apa Itu UV Mapping?</a><a href="#12-uv-space" class="level-one">12. UV Space</a><a href="#13-seam" class="level-one">13. Seam</a><a href="#14-strategi-seam" class="level-one">14. Strategi Seam</a><a href="#15-latihan-seam-pada-cube" class="level-one">15. Latihan Seam pada Cube</a><a href="#16-clear-seam" class="level-one">16. Clear Seam</a><a href="#17-contoh-seam-pada-cylinder" class="level-one">17. Contoh Seam pada Cylinder</a><a href="#18-menentukan-seam-asset-utama" class="level-one">18. Menentukan Seam Asset Utama</a><a href="#19-unwrap" class="level-one">19. Unwrap</a><a href="#20-apa-itu-uv-island" class="level-one">20. Apa Itu UV Island?</a><a href="#21-memilih-uv-island" class="level-one">21. Memilih UV Island</a><a href="#22-hubungan-scale-uv-dan-detail-texture" class="level-one">22. Hubungan Scale UV dan Detail Texture</a><a href="#23-checker-texture" class="level-one">23. Checker Texture</a><a href="#24-membuat-material-checker" class="level-one">24. Membuat Material Checker</a><a href="#25-menggunakan-uv-untuk-checker" class="level-one">25. Menggunakan UV untuk Checker</a><a href="#26-mendeteksi-distortion" class="level-one">26. Mendeteksi Distortion</a><a href="#27-memperbaiki-distortion" class="level-one">27. Memperbaiki Distortion</a><a href="#28-texel-density" class="level-one">28. Texel Density</a><a href="#29-kapan-texel-density-boleh-berbeda" class="level-one">29. Kapan Texel Density Boleh Berbeda?</a><a href="#30-pack-uv-islands" class="level-one">30. Pack UV Islands</a><a href="#31-margin-antar-island" class="level-one">31. Margin antar-Island</a><a href="#32-overlapping-uv" class="level-one">32. Overlapping UV</a><a href="#33-manual-unwrap-vs-smart-uv-project" class="level-one">33. Manual Unwrap vs Smart UV Project</a><a href="#34-eksperimen-smart-uv" class="level-one">34. Eksperimen Smart UV</a><a href="#35-material-di-blender" class="level-one">35. Material di Blender</a><a href="#36-principled-bsdf" class="level-one">36. Principled BSDF</a><a href="#37-eksperimen-base-color" class="level-one">37. Eksperimen Base Color</a><a href="#38-eksperimen-roughness" class="level-one">38. Eksperimen Roughness</a><a href="#39-eksperimen-metallic" class="level-one">39. Eksperimen Metallic</a><a href="#40-image-texture-node" class="level-one">40. Image Texture Node</a><a href="#41-struktur-folder-texture" class="level-one">41. Struktur Folder Texture</a><a href="#42-base-color-map" class="level-one">42. Base Color Map</a><a href="#43-base-color-dan-uv" class="level-one">43. Base Color dan UV</a><a href="#44-roughness-map" class="level-one">44. Roughness Map</a><a href="#45-membaca-roughness-map" class="level-one">45. Membaca Roughness Map</a><a href="#46-metallic-map" class="level-one">46. Metallic Map</a><a href="#47-membaca-metallic-map" class="level-one">47. Membaca Metallic Map</a><a href="#48-normal-map" class="level-one">48. Normal Map</a><a href="#49-normal-map-node" class="level-one">49. Normal Map Node</a><a href="#50-color-space-normal-map" class="level-one">50. Color Space Normal Map</a><a href="#51-normal-strength" class="level-one">51. Normal Strength</a><a href="#52-emission" class="level-one">52. Emission</a><a href="#53-emission-pada-principled-bsdf" class="level-one">53. Emission pada Principled BSDF</a><a href="#54-emission-map" class="level-one">54. Emission Map</a><a href="#55-pbr-node-flow-lengkap" class="level-one">55. PBR Node Flow Lengkap</a><a href="#56-color-space-konsep-penting" class="level-one">56. Color Space --- Konsep Penting</a><a href="#57-jika-texture-map-tidak-tersedia" class="level-one">57. Jika Texture Map Tidak Tersedia</a><a href="#58-membuat-roughness-map-sederhana" class="level-one">58. Membuat Roughness Map Sederhana</a><a href="#59-membuat-metallic-map-sederhana" class="level-one">59. Membuat Metallic Map Sederhana</a><a href="#60-membuat-emission-map-sederhana" class="level-one">60. Membuat Emission Map Sederhana</a><a href="#61-texture-painting-bukan-fokus-utama" class="level-one">61. Texture Painting Bukan Fokus Utama</a><a href="#62-milestone-1-model-preparation" class="level-one">62. Milestone 1 --- Model Preparation</a><a href="#63-milestone-2-mark-seam" class="level-one">63. Milestone 2 --- Mark Seam</a><a href="#64-milestone-3-unwrap" class="level-one">64. Milestone 3 --- Unwrap</a><a href="#65-milestone-4-checker-test" class="level-one">65. Milestone 4 --- Checker Test</a><a href="#66-milestone-5-uv-island-adjustment" class="level-one">66. Milestone 5 --- UV Island Adjustment</a><a href="#67-milestone-6-base-color" class="level-one">67. Milestone 6 --- Base Color</a><a href="#68-milestone-7-roughness-metallic" class="level-one">68. Milestone 7 --- Roughness + Metallic</a><a href="#69-milestone-8-normal-map" class="level-one">69. Milestone 8 --- Normal Map</a><a href="#70-milestone-9-emission" class="level-one">70. Milestone 9 --- Emission</a><a href="#71-milestone-10-final-material-review" class="level-one">71. Milestone 10 --- Final Material Review</a><a href="#72-eksperimen-wajib-1-seam-strategy" class="level-one">72. Eksperimen Wajib 1 --- Seam Strategy</a><a href="#73-eksperimen-wajib-2-manual-vs-smart-uv" class="level-one">73. Eksperimen Wajib 2 --- Manual vs Smart UV</a><a href="#74-eksperimen-wajib-3-checker-distortion" class="level-one">74. Eksperimen Wajib 3 --- Checker Distortion</a><a href="#75-eksperimen-wajib-4-texel-density" class="level-one">75. Eksperimen Wajib 4 --- Texel Density</a><a href="#76-eksperimen-wajib-5-uv-margin" class="level-one">76. Eksperimen Wajib 5 --- UV Margin</a><a href="#77-eksperimen-wajib-6-base-color-solid-vs-map" class="level-one">77. Eksperimen Wajib 6 --- Base Color Solid vs Map</a><a href="#78-eksperimen-wajib-7-roughness" class="level-one">78. Eksperimen Wajib 7 --- Roughness</a><a href="#79-eksperimen-wajib-8-metallic" class="level-one">79. Eksperimen Wajib 8 --- Metallic</a><a href="#80-eksperimen-wajib-9-color-space" class="level-one">80. Eksperimen Wajib 9 --- Color Space</a><a href="#81-eksperimen-wajib-10-normal-map" class="level-one">81. Eksperimen Wajib 10 --- Normal Map</a><a href="#82-eksperimen-wajib-11-normal-strength" class="level-one">82. Eksperimen Wajib 11 --- Normal Strength</a><a href="#83-eksperimen-wajib-12-emission" class="level-one">83. Eksperimen Wajib 12 --- Emission</a><a href="#84-tugas-utama" class="level-one">84. Tugas Utama</a><a href="#uv-mapped-pbr-asset" class="level-one">UV-Mapped PBR Asset</a><a href="#85-challenge-a-multi-material-surface" class="level-one">85. Challenge A --- Multi-Material Surface</a><a href="#86-challenge-b-intentional-uv-overlap" class="level-one">86. Challenge B --- Intentional UV Overlap</a><a href="#87-challenge-c-hero-texel-density" class="level-one">87. Challenge C --- Hero Texel Density</a><a href="#88-challenge-d-custom-emission-mask" class="level-one">88. Challenge D --- Custom Emission Mask</a><a href="#89-challenge-e-custom-roughness-variation" class="level-one">89. Challenge E --- Custom Roughness Variation</a><a href="#90-challenge-f-metal-painted-surface" class="level-one">90. Challenge F --- Metal + Painted Surface</a><a href="#91-challenge-g-uv-optimization" class="level-one">91. Challenge G --- UV Optimization</a><a href="#92-challenge-h-normal-detail" class="level-one">92. Challenge H --- Normal Detail</a><a href="#93-debugging-texture-tidak-muncul" class="level-one">93. Debugging --- Texture Tidak Muncul</a><a href="#94-debugging-texture-stretched" class="level-one">94. Debugging --- Texture Stretched</a><a href="#95-debugging-checker-berbeda-ukuran" class="level-one">95. Debugging --- Checker Berbeda Ukuran</a><a href="#96-debugging-terlalu-banyak-uv-island" class="level-one">96. Debugging --- Terlalu Banyak UV Island</a><a href="#97-debugging-uv-island-overlap" class="level-one">97. Debugging --- UV Island Overlap</a><a href="#98-debugging-roughness-terlihat-salah" class="level-one">98. Debugging --- Roughness Terlihat Salah</a><a href="#99-debugging-metallic-tidak-terlihat-jelas" class="level-one">99. Debugging --- Metallic Tidak Terlihat Jelas</a><a href="#100-debugging-normal-map-tampak-salah" class="level-one">100. Debugging --- Normal Map Tampak Salah</a><a href="#101-debugging-emission-tidak-terlihat" class="level-one">101. Debugging --- Emission Tidak Terlihat</a><a href="#102-debugging-texture-hilang-saat-file-dipindah" class="level-one">102. Debugging --- Texture Hilang Saat File Dipindah</a><a href="#103-pack-resources-opsional-tetapi-disarankan" class="level-one">103. Pack Resources --- Opsional tetapi Disarankan</a><a href="#104-test-case" class="level-one">104. Test Case</a><a href="#105-pertanyaan-pemahaman" class="level-one">105. Pertanyaan Pemahaman</a><a href="#106-pertanyaan-analisis" class="level-one">106. Pertanyaan Analisis</a><a href="#a-seam" class="">A --- Seam</a><a href="#b-checker" class="">B --- Checker</a><a href="#c-texel-density" class="">C --- Texel Density</a><a href="#d-roughness" class="">D --- Roughness</a><a href="#e-metallic" class="">E --- Metallic</a><a href="#f-normal-map" class="">F --- Normal Map</a><a href="#g-color-space" class="">G --- Color Space</a><a href="#h-pipeline" class="">H --- Pipeline</a><a href="#107-dokumentasi-wajib" class="level-one">107. Dokumentasi Wajib</a><a href="#108-struktur-pengumpulan" class="level-one">108. Struktur Pengumpulan</a><a href="#109-isi-readme" class="level-one">109. Isi README</a><a href="#110-checklist-pengumpulan" class="level-one">110. Checklist Pengumpulan</a><a href="#111-refleksi-praktikum" class="level-one">111. Refleksi Praktikum</a><a href="#112-hubungan-dengan-pertemuan-11" class="level-one">112. Hubungan dengan Pertemuan 11</a><a href="#113-ringkasan-praktikum" class="level-one">113. Ringkasan Praktikum</a><a href="#uv-mapped-pbr-asset" class="level-one">UV-Mapped PBR Asset</a><a href="#blender-lighting-camera-rendering" class="level-one">Blender Lighting, Camera &amp; Rendering</a></aside><div class="practical-column"><section class="practical-main"><div class="tabs"><button class="active"><span class="material-symbols-rounded icon">description</span>Panduan Utama</button><button class=""><span class="material-symbols-rounded icon">preview</span>Output</button><button class=""><span class="material-symbols-rounded icon">checklist</span>Checklist Tugas</button></div><article class="markdown-content"><h1 id="modul-praktikum-grafika-komputer-pertemuan-10">Modul Praktikum Grafika Komputer --- Pertemuan 10</h1><h2 id="blender-materials-uv-texturing">Blender Materials, UV &amp; Texturing</h2><p><strong>Mata Kuliah:</strong> EF234504 --- Grafika Komputer<br><strong>Pertemuan:</strong> 10<br><strong>Topik:</strong> Blender Materials, UV &amp; Texturing<br><strong>Dosen:</strong> Dr.&nbsp;Darlis Herumurti<br><strong>Departemen:</strong> Teknik Informatika</p>
+<hr>
+<h1 id="1-deskripsi-praktikum">1. Deskripsi Praktikum</h1><p>Pada Pertemuan 9 mahasiswa telah membuat geometry asset 3D. Pertemuan 10<br>melanjutkan asset tersebut dari sisi <strong>surface appearance</strong>.</p>
+<p>Alur praktikum:</p>
+<pre><code class="hljs language-plaintext">3D Model
+↓
+Model Preparation
+↓
+Mark Seam
+↓
+UV Unwrap
+↓
+UV Island
+↓
+Checker Test
+↓
+Distortion &amp; Texel Density Review
+↓
+Pack UV
+↓
+Principled BSDF
+↓
+Base Color
+↓
+Roughness
+↓
+Metallic
+↓
+Normal Map
+↓
+Emission
+↓
+Final PBR Material</code></pre><p>Target akhir adalah satu asset yang mempunyai UV layout yang layak dan<br>material PBR yang siap digunakan pada tahap <strong>Lighting, Camera &amp;<br>Rendering</strong>.</p>
+<hr>
+<h1 id="2-capaian-praktikum">2. Capaian Praktikum</h1><p>Setelah menyelesaikan praktikum, mahasiswa mampu:</p>
+<ol>
+<li>menjelaskan hubungan geometry, material, dan texture;</li>
+<li>menggunakan Material Properties dan Shader Editor;</li>
+<li>menggunakan Principled BSDF;</li>
+<li>menjelaskan fungsi UV Mapping;</li>
+<li>menentukan seam berdasarkan struktur object;</li>
+<li>melakukan Mark Seam;</li>
+<li>melakukan Unwrap;</li>
+<li>membaca UV layout pada UV Editor;</li>
+<li>menjelaskan UV Island;</li>
+<li>mengidentifikasi UV distortion;</li>
+<li>menggunakan checker texture untuk evaluasi UV;</li>
+<li>memperbaiki scale dan orientasi UV Island;</li>
+<li>mempertimbangkan texel density;</li>
+<li>melakukan packing UV dengan margin yang layak;</li>
+<li>menjelaskan overlapping UV;</li>
+<li>membedakan manual unwrap dan Smart UV Project;</li>
+<li>menggunakan Image Texture;</li>
+<li>menghubungkan Base Color Map;</li>
+<li>menghubungkan Roughness Map;</li>
+<li>menghubungkan Metallic Map;</li>
+<li>menghubungkan Normal Map melalui Normal Map node;</li>
+<li>menggunakan color space yang tepat untuk texture warna dan texture<br>data;</li>
+<li>membuat area Emission;</li>
+<li>menjelaskan fungsi Emission Map;</li>
+<li>mengintegrasikan beberapa texture map ke satu material PBR;</li>
+<li>melakukan final material review.</li>
+</ol>
+<hr>
+<h1 id="3-asset-yang-digunakan">3. Asset yang Digunakan</h1><p>Gunakan asset hasil Pertemuan 9.</p>
+<p>Contoh:</p>
+<ul>
+<li>sci-fi crate;</li>
+<li>toolbox;</li>
+<li>control panel;</li>
+<li>robot head;</li>
+<li>lamp;</li>
+<li>mechanical prop.</li>
+</ul>
+<p>Disarankan menggunakan asset yang memiliki:</p>
+<ul>
+<li>beberapa bidang dengan orientasi berbeda;</li>
+<li>detail panel;</li>
+<li>bevel;</li>
+<li>beberapa bagian yang memerlukan seam;</li>
+<li>area metal/non-metal;</li>
+<li>area yang memungkinkan emission.</li>
+</ul>
+<p>Jika asset Pertemuan 9 belum layak, lakukan perbaikan geometry<br>secukupnya sebelum UV.</p>
+<hr>
+<h1 id="4-konsep-geometry-vs-surface-appearance">4. Konsep: Geometry vs Surface Appearance</h1><p>Geometry menentukan:</p>
+<pre><code class="hljs language-plaintext">Shape
+Silhouette
+Volume</code></pre><p>Material dan texture menentukan:</p>
+<pre><code class="hljs language-plaintext">Color
+Surface Roughness
+Metal Character
+Small Surface Detail
+Emission</code></pre><p>Secara konseptual:</p>
+<pre><code class="hljs language-plaintext">Geometry
++
+Material
++
+Texture
+=
+Visible Surface</code></pre><p>Normal Map dapat membuat detail shading, tetapi tidak menggantikan<br>geometry yang diperlukan untuk silhouette.</p>
+<hr>
+<h1 id="5-persiapan-file">5. Persiapan File</h1><p>Buka file <code class="inline-code inline-code-variable">.blend</code> Pertemuan 9.</p>
+<p>Simpan sebagai file baru agar versi modeling tetap tersedia:</p>
+<pre><code class="hljs language-plaintext">P10_NRP_Nama.blend</code></pre><p>Jangan langsung menimpa file Pertemuan 9.</p>
+<hr>
+<h1 id="6-backup-sebelum-uv">6. Backup Sebelum UV</h1><p>Sebelum memulai:</p>
+<pre><code class="hljs language-plaintext">File
+→ Save As</code></pre><p>Prinsip workflow:</p>
+<pre><code class="hljs language-plaintext">P09_Modeling.blend
+↓
+P10_UV_Material.blend</code></pre><p>Ini memudahkan rollback jika terjadi kesalahan besar.</p>
+<hr>
+<h1 id="7-pemeriksaan-model">7. Pemeriksaan Model</h1><p>Sebelum UV, periksa:</p>
+<ul>
+<li>object naming;</li>
+<li>duplicate geometry;</li>
+<li>normal;</li>
+<li>modifier;</li>
+<li>scale;</li>
+<li>topology;</li>
+<li>bagian yang memang perlu dipisah menjadi object berbeda.</li>
+</ul>
+<p>UV yang baik sulit dicapai jika geometry masih bermasalah.</p>
+<hr>
+<h1 id="8-apply-scale">8. Apply Scale</h1><p>Pilih object utama.</p>
+<p>Periksa transform.</p>
+<p>Jika scale bukan:</p>
+<pre><code class="hljs language-plaintext">1, 1, 1</code></pre><p>dan bentuk final sudah ditentukan, gunakan:</p>
+<pre><code class="hljs language-plaintext">Ctrl + A
+→ Scale</code></pre><p>Mengapa?</p>
+<p>Karena scale object yang tidak konsisten dapat memengaruhi beberapa<br>operasi dan menyulitkan evaluasi ukuran surface.</p>
+<hr>
+<h1 id="9-periksa-normal">9. Periksa Normal</h1><p>Masuk Edit Mode:</p>
+<pre><code class="hljs language-plaintext">Tab
+A
+Shift + N</code></pre><p>Tujuan:</p>
+<blockquote>
+<p>memastikan orientasi normal face konsisten.</p>
+</blockquote>
+<p>Normal geometry berbeda dari <strong>Normal Map</strong>. Geometry normal menentukan<br>arah permukaan asli; Normal Map memodifikasi arah shading secara visual.</p>
+<hr>
+<h1 id="10-workspace-untuk-uv">10. Workspace untuk UV</h1><p>Blender menyediakan workspace:</p>
+<pre><code class="hljs language-plaintext">UV Editing</code></pre><p>Umumnya workspace ini menampilkan:</p>
+<pre><code class="hljs language-plaintext">UV Editor
++
+3D Viewport</code></pre><p>Hubungannya:</p>
+<pre><code class="hljs language-plaintext">Face pada 3D Viewport
+↔
+UV Face pada UV Editor</code></pre><p>Selection pada mesh dapat terlihat pada UV layout.</p>
+<hr>
+<h1 id="11-apa-itu-uv-mapping">11. Apa Itu UV Mapping?</h1><p>Texture image adalah 2D:</p>
+<pre><code class="hljs language-plaintext">U
+V</code></pre><p>sedangkan model berada di 3D:</p>
+<pre><code class="hljs language-plaintext">X
+Y
+Z</code></pre><p>UV Mapping menentukan bagian image 2D mana yang digunakan oleh setiap<br>face pada surface.</p>
+<hr>
+<h1 id="12-uv-space">12. UV Space</h1><p>UV space utama umumnya:</p>
+<pre><code class="hljs language-plaintext">U = 0 ... 1
+V = 0 ... 1</code></pre><p>Area ini dapat dibayangkan sebagai satu lembar texture.</p>
+<pre><code class="hljs language-plaintext">(0,1) ┌──────────┐ (1,1)
+      │          │
+      │ UV Space │
+      │          │
+(0,0) └──────────┘ (1,0)</code></pre><hr>
+<h1 id="13-seam">13. Seam</h1><p>Seam adalah edge yang ditandai sebagai lokasi potong saat mesh dibuka ke<br>2D.</p>
+<p>Analogi:</p>
+<pre><code class="hljs language-plaintext">3D cardboard box
+↓
+cut selected edges
+↓
+open / flatten
+↓
+2D layout</code></pre><p>Seam bukan geometry baru. Seam adalah informasi yang membantu proses<br>unwrap.</p>
+<hr>
+<h1 id="14-strategi-seam">14. Strategi Seam</h1><p>Seam yang baik biasanya:</p>
+<ul>
+<li>berada pada area kurang terlihat;</li>
+<li>mengikuti perubahan bentuk;</li>
+<li>memisahkan bagian yang secara logis berbeda;</li>
+<li>mengurangi stretching;</li>
+<li>menghasilkan island yang mudah dipahami.</li>
+</ul>
+<p>Tujuan bukan membuat seam sesedikit mungkin.</p>
+<p>Tujuan:</p>
+<pre><code class="hljs language-plaintext">reasonable number of seams
++
+low distortion
++
+manageable islands</code></pre><hr>
+<h1 id="15-latihan-seam-pada-cube">15. Latihan Seam pada Cube</h1><p>Buat cube latihan atau duplicate body asset.</p>
+<p>Masuk Edit Mode:</p>
+<pre><code class="hljs language-plaintext">Tab
+2</code></pre><p>Pilih beberapa edge yang akan menjadi garis potong.</p>
+<p>Gunakan:</p>
+<pre><code class="hljs language-plaintext">Ctrl + E
+→ Mark Seam</code></pre><p>Edge seam akan ditandai pada viewport sesuai tampilan Blender.</p>
+<hr>
+<h1 id="16-clear-seam">16. Clear Seam</h1><p>Jika seam salah:</p>
+<pre><code class="hljs language-plaintext">Select Edge
+Ctrl + E
+→ Clear Seam</code></pre><p>Jangan takut mengubah seam. UV unwrap adalah proses iteratif:</p>
+<pre><code class="hljs language-plaintext">Mark
+↓
+Unwrap
+↓
+Inspect
+↓
+Revise Seam
+↓
+Unwrap Again</code></pre><hr>
+<h1 id="17-contoh-seam-pada-cylinder">17. Contoh Seam pada Cylinder</h1><p>Strategi dasar:</p>
+<pre><code class="hljs language-plaintext">1 seam vertikal pada side
++
+seam pemisah top
++
+seam pemisah bottom</code></pre><p>Hasil ideal secara konseptual:</p>
+<pre><code class="hljs language-plaintext">Side → strip island
+Top → circular island
+Bottom → circular island</code></pre><p>Latihan ini membantu memahami bahwa seam menentukan cara surface dibuka.</p>
+<hr>
+<h1 id="18-menentukan-seam-asset-utama">18. Menentukan Seam Asset Utama</h1><p>Pada hard-surface asset, identifikasi:</p>
+<pre><code class="hljs language-plaintext">Front
+Back
+Top
+Bottom
+Left
+Right
+Panel / detail</code></pre><p>Tentukan seam pada:</p>
+<ul>
+<li>sisi belakang;</li>
+<li>sudut yang secara visual sudah menjadi batas;</li>
+<li>bagian bawah;</li>
+<li>pertemuan panel;</li>
+<li>area yang sulit diratakan jika tetap terhubung.</li>
+</ul>
+<hr>
+<h1 id="19-unwrap">19. Unwrap</h1><p>Setelah seam dibuat:</p>
+<pre><code class="hljs language-plaintext">Edit Mode
+A
+U
+→ Unwrap</code></pre><p>Blender membuat UV Island berdasarkan geometry dan seam.</p>
+<p>Buka UV Editor dan periksa hasil.</p>
+<hr>
+<h1 id="20-apa-itu-uv-island">20. Apa Itu UV Island?</h1><p>UV Island adalah kelompok face yang masih terhubung di UV space.</p>
+<p>Satu object dapat menghasilkan:</p>
+<pre><code class="hljs language-plaintext">1 island
+atau
+banyak islands</code></pre><p>Banyak island bukan otomatis buruk. Yang penting adalah alasan pemisahan<br>dan kualitas layout.</p>
+<hr>
+<h1 id="21-memilih-uv-island">21. Memilih UV Island</h1><p>Di UV Editor, selection dapat dipindah, diputar, dan di-scale.</p>
+<p>Transform dasar tetap mengikuti pola Blender:</p>
+<pre><code class="hljs language-plaintext">G
+→ Move
+
+R
+→ Rotate
+
+S
+→ Scale</code></pre><p>Gunakan transform UV untuk mengatur layout, bukan untuk mengubah<br>geometry 3D.</p>
+<hr>
+<h1 id="22-hubungan-scale-uv-dan-detail-texture">22. Hubungan Scale UV dan Detail Texture</h1><p>Secara umum:</p>
+<pre><code class="hljs language-plaintext">UV Island lebih besar
+→ mendapat lebih banyak area texture
+→ potensi detail lebih tinggi
+
+UV Island lebih kecil
+→ area texture lebih sedikit
+→ detail lebih rendah</code></pre><p>Inilah dasar pembahasan <strong>texel density</strong>.</p>
+<hr>
+<h1 id="23-checker-texture">23. Checker Texture</h1><p>Sebelum menggunakan texture final, evaluasi UV dengan pola checker.</p>
+<p>Tujuan checker:</p>
+<ul>
+<li>melihat stretching;</li>
+<li>melihat compression;</li>
+<li>membandingkan scale detail;</li>
+<li>memeriksa orientation.</li>
+</ul>
+<p>UV yang sehat cenderung menampilkan checker dengan bentuk dan ukuran<br>relatif konsisten.</p>
+<hr>
+<h1 id="24-membuat-material-checker">24. Membuat Material Checker</h1><p>Buat material sementara:</p>
+<pre><code class="hljs language-plaintext">Material Properties
+→ New</code></pre><p>Buka:</p>
+<pre><code class="hljs language-plaintext">Shader Editor</code></pre><p>Principled BSDF dan Material Output akan tersedia.</p>
+<p>Untuk checker procedural, tambahkan:</p>
+<pre><code class="hljs language-plaintext">Shift + A
+→ Texture
+→ Checker Texture</code></pre><p>Hubungkan:</p>
+<pre><code class="hljs language-plaintext">Checker Texture — Color
+↓
+Principled BSDF — Base Color</code></pre><hr>
+<h1 id="25-menggunakan-uv-untuk-checker">25. Menggunakan UV untuk Checker</h1><p>Tambahkan bila diperlukan:</p>
+<pre><code class="hljs language-plaintext">Texture Coordinate</code></pre><p>Gunakan output:</p>
+<pre><code class="hljs language-plaintext">UV</code></pre><p>ke input Vector Checker Texture.</p>
+<p>Alur:</p>
+<pre><code class="hljs language-plaintext">Texture Coordinate — UV
+↓
+Checker Texture
+↓
+Principled BSDF — Base Color
+↓
+Material Output</code></pre><p>Checker procedural ini digunakan untuk evaluasi UV. Texture map final<br>nantinya dapat menggunakan Image Texture.</p>
+<hr>
+<h1 id="26-mendeteksi-distortion">26. Mendeteksi Distortion</h1><p>Perhatikan checker.</p>
+<p>Masalah:</p>
+<pre><code class="hljs language-plaintext">Square → Rectangle</code></pre><p>menunjukkan stretching/compression.</p>
+<p>Contoh:</p>
+<pre><code class="hljs language-plaintext">checker memanjang horizontal
+→ UV/surface relation tidak proporsional
+
+checker sangat kecil pada satu area
+→ island mendapat texel density lebih tinggi</code></pre><hr>
+<h1 id="27-memperbaiki-distortion">27. Memperbaiki Distortion</h1><p>Jika distortion besar:</p>
+<ol>
+<li>periksa seam;</li>
+<li>tambah atau pindahkan seam;</li>
+<li>lakukan Unwrap ulang;</li>
+<li>periksa bentuk island;</li>
+<li>scale/rotate island jika diperlukan;</li>
+<li>cek checker lagi.</li>
+</ol>
+<p>Jangan hanya memaksa island menjadi bentuk tertentu jika masalah<br>sebenarnya berasal dari seam.</p>
+<hr>
+<h1 id="28-texel-density">28. Texel Density</h1><p>Texel density secara konseptual menunjukkan:</p>
+<pre><code class="hljs language-plaintext">jumlah pixel texture
+per luas surface</code></pre><p>Dalam praktikum ini tidak perlu menghitung secara matematis.</p>
+<p>Evaluasi visual menggunakan checker:</p>
+<pre><code class="hljs language-plaintext">checker relatif sama ukuran
+≈ texel density relatif konsisten</code></pre><hr>
+<h1 id="29-kapan-texel-density-boleh-berbeda">29. Kapan Texel Density Boleh Berbeda?</h1><p>Tidak selalu semua surface harus identik.</p>
+<p>Area penting dapat diberi lebih banyak area UV, misalnya:</p>
+<ul>
+<li>front panel;</li>
+<li>logo area;</li>
+<li>control panel;</li>
+<li>face karakter;</li>
+<li>detail hero asset.</li>
+</ul>
+<p>Namun perbedaan harus disengaja, bukan karena layout tidak terkontrol.</p>
+<hr>
+<h1 id="30-pack-uv-islands">30. Pack UV Islands</h1><p>Setelah island cukup baik:</p>
+<pre><code class="hljs language-plaintext">UV
+→ Pack Islands</code></pre><p>Tujuan:</p>
+<ul>
+<li>memanfaatkan UV space;</li>
+<li>menjaga margin;</li>
+<li>mengurangi ruang kosong yang tidak perlu.</li>
+</ul>
+<p>Setelah packing, inspeksi kembali ukuran island.</p>
+<hr>
+<h1 id="31-margin-antar-island">31. Margin antar-Island</h1><p>Jangan membuat island saling menempel.</p>
+<p>Margin diperlukan untuk mengurangi risiko:</p>
+<pre><code class="hljs language-plaintext">texture bleeding</code></pre><p>terutama saat texture mengalami filtering atau digunakan pada resolusi<br>berbeda.</p>
+<p>Prinsip:</p>
+<pre><code class="hljs language-plaintext">efficient packing
+≠
+zero margin</code></pre><hr>
+<h1 id="32-overlapping-uv">32. Overlapping UV</h1><p>Overlap berarti dua atau lebih surface menggunakan area UV yang sama.</p>
+<p>Ini dapat berguna untuk:</p>
+<ul>
+<li>bagian identik;</li>
+<li>detail simetris;</li>
+<li>texture yang memang ingin dibagi.</li>
+</ul>
+<p>Namun jika menggunakan <strong>unique texture</strong>, overlap yang tidak disengaja<br>harus dihindari.</p>
+<hr>
+<h1 id="33-manual-unwrap-vs-smart-uv-project">33. Manual Unwrap vs Smart UV Project</h1><p>Manual:</p>
+<pre><code class="hljs language-plaintext">Mark Seam
+↓
+Unwrap</code></pre><p>Kelebihan:</p>
+<ul>
+<li>kontrol tinggi;</li>
+<li>island lebih terencana.</li>
+</ul>
+<p>Smart UV:</p>
+<pre><code class="hljs language-plaintext">U
+→ Smart UV Project</code></pre><p>Kelebihan:</p>
+<ul>
+<li>cepat.</li>
+</ul>
+<p>Kekurangan:</p>
+<ul>
+<li>island dapat sangat banyak;</li>
+<li>layout kurang terkontrol.</li>
+</ul>
+<p>Untuk asset utama, utamakan manual unwrap pada bagian penting. Smart UV<br>boleh digunakan sebagai eksperimen/perbandingan.</p>
+<hr>
+<h1 id="34-eksperimen-smart-uv">34. Eksperimen Smart UV</h1><p>Duplicate object atau simpan backup.</p>
+<p>Metode A:</p>
+<pre><code class="hljs language-plaintext">Manual Seam + Unwrap</code></pre><p>Metode B:</p>
+<pre><code class="hljs language-plaintext">Smart UV Project</code></pre><p>Bandingkan:</p>
+<ul>
+<li>jumlah island;</li>
+<li>bentuk island;</li>
+<li>distortion;</li>
+<li>kemudahan memahami layout;</li>
+<li>packing.</li>
+</ul>
+<hr>
+<h1 id="35-material-di-blender">35. Material di Blender</h1><p>Material menentukan bagaimana surface merespons cahaya.</p>
+<p>Pertemuan ini fokus pada:</p>
+<pre><code class="hljs language-plaintext">Principled BSDF</code></pre><p>Parameter:</p>
+<pre><code class="hljs language-plaintext">Base Color
+Roughness
+Metallic
+Normal
+Emission</code></pre><hr>
+<h1 id="36-principled-bsdf">36. Principled BSDF</h1><p>Node utama:</p>
+<pre><code class="hljs language-plaintext">Principled BSDF
+↓
+Material Output</code></pre><p>Principled BSDF menggabungkan parameter material dalam workflow PBR yang<br>praktis.</p>
+<p>Sebelum memasang texture map, ubah parameter secara manual untuk<br>memahami efeknya.</p>
+<hr>
+<h1 id="37-eksperimen-base-color">37. Eksperimen Base Color</h1><p>Pada Principled BSDF:</p>
+<pre><code class="hljs language-plaintext">Base Color</code></pre><p>ubah ke beberapa warna.</p>
+<p>Amati:</p>
+<blockquote>
+<p>Base Color mengubah warna dasar surface, tetapi belum memberikan<br>variasi detail spasial seperti image texture.</p>
+</blockquote>
+<hr>
+<h1 id="38-eksperimen-roughness">38. Eksperimen Roughness</h1><p>Coba:</p>
+<pre><code class="hljs language-plaintext">Roughness = 0.1
+Roughness = 0.5
+Roughness = 0.9</code></pre><p>Secara konsep:</p>
+<pre><code class="hljs language-plaintext">rendah
+→ lebih halus / highlight lebih tajam
+
+tinggi
+→ lebih kasar / highlight lebih menyebar</code></pre><p>Hasil visual juga bergantung pada lighting/environment.</p>
+<hr>
+<h1 id="39-eksperimen-metallic">39. Eksperimen Metallic</h1><p>Coba:</p>
+<pre><code class="hljs language-plaintext">Metallic = 0
+Metallic = 1</code></pre><p>Contoh:</p>
+<pre><code class="hljs language-plaintext">Plastic / Wood / Stone
+→ non-metal
+
+Steel / Aluminum / Copper
+→ metal</code></pre><p>Material metal memerlukan lingkungan/lighting yang memadai agar karakter<br>refleksinya terlihat.</p>
+<hr>
+<h1 id="40-image-texture-node">40. Image Texture Node</h1><p>Untuk menggunakan image:</p>
+<pre><code class="hljs language-plaintext">Shader Editor
+Shift + A
+→ Texture
+→ Image Texture</code></pre><p>Klik:</p>
+<pre><code class="hljs language-plaintext">Open</code></pre><p>kemudian pilih file texture.</p>
+<hr>
+<h1 id="41-struktur-folder-texture">41. Struktur Folder Texture</h1><p>Gunakan struktur yang rapi:</p>
+<pre><code class="hljs language-plaintext">P10_NRP_Nama/
+├── P10_NRP_Nama.blend
+└── textures/
+    ├── asset_basecolor.png
+    ├── asset_roughness.png
+    ├── asset_metallic.png
+    ├── asset_normal.png
+    └── asset_emission.png</code></pre><p>Nama file dapat berbeda, tetapi harus mudah dipahami.</p>
+<hr>
+<h1 id="42-base-color-map">42. Base Color Map</h1><p>Tambahkan Image Texture:</p>
+<pre><code class="hljs language-plaintext">asset_basecolor.png</code></pre><p>Hubungkan:</p>
+<pre><code class="hljs language-plaintext">Image Texture — Color
+↓
+Principled BSDF — Base Color</code></pre><p>Color Space:</p>
+<pre><code class="hljs language-plaintext">sRGB</code></pre><p>karena Base Color merupakan data warna visual.</p>
+<hr>
+<h1 id="43-base-color-dan-uv">43. Base Color dan UV</h1><p>Image Texture membaca koordinat surface melalui UV.</p>
+<p>Secara konseptual:</p>
+<pre><code class="hljs language-plaintext">3D Face
+↓
+UV Coordinate
+↓
+Image Pixel
+↓
+Base Color</code></pre><p>Jika texture tampak salah posisi, masalah dapat berasal dari UV, bukan<br>dari image.</p>
+<hr>
+<h1 id="44-roughness-map">44. Roughness Map</h1><p>Tambahkan:</p>
+<pre><code class="hljs language-plaintext">asset_roughness.png</code></pre><p>Hubungkan:</p>
+<pre><code class="hljs language-plaintext">Image Texture — Color
+↓
+Principled BSDF — Roughness</code></pre><p>Set:</p>
+<pre><code class="hljs language-plaintext">Color Space = Non-Color</code></pre><p>Karena Roughness Map adalah data, bukan warna untuk dilihat sebagai<br>gambar artistik.</p>
+<hr>
+<h1 id="45-membaca-roughness-map">45. Membaca Roughness Map</h1><p>Secara umum pada workflow yang digunakan dalam materi:</p>
+<pre><code class="hljs language-plaintext">gelap
+→ lebih halus
+
+terang
+→ lebih kasar</code></pre><p>Periksa material dengan lighting yang cukup agar perbedaannya terlihat.</p>
+<hr>
+<h1 id="46-metallic-map">46. Metallic Map</h1><p>Tambahkan:</p>
+<pre><code class="hljs language-plaintext">asset_metallic.png</code></pre><p>Hubungkan:</p>
+<pre><code class="hljs language-plaintext">Image Texture — Color
+↓
+Principled BSDF — Metallic</code></pre><p>Set:</p>
+<pre><code class="hljs language-plaintext">Color Space = Non-Color</code></pre><hr>
+<h1 id="47-membaca-metallic-map">47. Membaca Metallic Map</h1><p>Secara umum:</p>
+<pre><code class="hljs language-plaintext">hitam
+→ non-metal
+
+putih
+→ metal</code></pre><p>Metallic Map berguna jika satu material mempunyai area metal dan<br>non-metal.</p>
+<p>Contoh:</p>
+<pre><code class="hljs language-plaintext">painted body
++
+exposed metal</code></pre><hr>
+<h1 id="48-normal-map">48. Normal Map</h1><p>Normal Map memberi ilusi detail permukaan tanpa menambah silhouette<br>geometry.</p>
+<p>Contoh detail:</p>
+<ul>
+<li>scratch;</li>
+<li>small panel;</li>
+<li>emboss;</li>
+<li>surface bumps.</li>
+</ul>
+<p>Normal Map memengaruhi shading, bukan bentuk luar object.</p>
+<hr>
+<h1 id="49-normal-map-node">49. Normal Map Node</h1><p>Jangan menghubungkan Normal Map image langsung ke input Normal<br>Principled BSDF.</p>
+<p>Workflow:</p>
+<pre><code class="hljs language-plaintext">Image Texture
+↓
+Normal Map
+↓
+Principled BSDF — Normal</code></pre><p>Tambahkan:</p>
+<pre><code class="hljs language-plaintext">Shift + A
+→ Vector
+→ Normal Map</code></pre><hr>
+<h1 id="50-color-space-normal-map">50. Color Space Normal Map</h1><p>Pada Image Texture untuk normal:</p>
+<pre><code class="hljs language-plaintext">Color Space = Non-Color</code></pre><p>Kemudian:</p>
+<pre><code class="hljs language-plaintext">Image Texture — Color
+↓
+Normal Map — Color
+↓
+Normal Map — Normal
+↓
+Principled BSDF — Normal</code></pre><hr>
+<h1 id="51-normal-strength">51. Normal Strength</h1><p>Node Normal Map memiliki:</p>
+<pre><code class="hljs language-plaintext">Strength</code></pre><p>Coba:</p>
+<pre><code class="hljs language-plaintext">0
+0.5
+1.0
+2.0</code></pre><p>Amati perubahan.</p>
+<p>Nilai terlalu tinggi dapat membuat shading terlihat berlebihan/tidak<br>natural.</p>
+<hr>
+<h1 id="52-emission">52. Emission</h1><p>Emission membuat surface tampak memancarkan cahaya sendiri.</p>
+<p>Contoh:</p>
+<ul>
+<li>LED;</li>
+<li>screen;</li>
+<li>robot eye;</li>
+<li>neon strip;</li>
+<li>sci-fi indicator.</li>
+</ul>
+<p>Pada asset hard-surface, pilih area kecil agar emission menjadi aksen.</p>
+<hr>
+<h1 id="53-emission-pada-principled-bsdf">53. Emission pada Principled BSDF</h1><p>Gunakan input emission pada Principled BSDF yang tersedia pada versi<br>Blender yang digunakan.</p>
+<p>Atur:</p>
+<pre><code class="hljs language-plaintext">Emission Color
+Emission Strength</code></pre><p>Nama/penempatan field dapat sedikit berbeda antarversi Blender, tetapi<br>konsepnya sama:</p>
+<pre><code class="hljs language-plaintext">color
++
+strength</code></pre><hr>
+<h1 id="54-emission-map">54. Emission Map</h1><p>Jika memiliki:</p>
+<pre><code class="hljs language-plaintext">asset_emission.png</code></pre><p>gunakan untuk menentukan bagian yang emissive.</p>
+<p>Secara konseptual:</p>
+<pre><code class="hljs language-plaintext">Emission Map
+↓
+Emission Input</code></pre><p>Area gelap dapat digunakan sebagai area non-emissive, sedangkan area<br>yang berisi informasi emission mengaktifkan bagian tertentu sesuai<br>texture yang dibuat.</p>
+<hr>
+<h1 id="55-pbr-node-flow-lengkap">55. PBR Node Flow Lengkap</h1><p>Struktur material:</p>
+<pre><code class="hljs language-plaintext">Base Color Image
+(sRGB)
+      ↓
+Base Color
+
+Roughness Image
+(Non-Color)
+      ↓
+Roughness
+
+Metallic Image
+(Non-Color)
+      ↓
+Metallic
+
+Normal Image
+(Non-Color)
+      ↓
+Normal Map Node
+      ↓
+Normal
+
+Emission Image
+      ↓
+Emission
+
+        ↓
+Principled BSDF
+        ↓
+Material Output</code></pre><hr>
+<h1 id="56-color-space-konsep-penting">56. Color Space --- Konsep Penting</h1><p>Gunakan:</p>
+<pre><code class="hljs language-plaintext">Base Color
+→ sRGB
+
+Roughness
+→ Non-Color
+
+Metallic
+→ Non-Color
+
+Normal
+→ Non-Color</code></pre><p>Mengapa?</p>
+<p>Base Color merepresentasikan warna visual.</p>
+<p>Roughness, Metallic, dan Normal menyimpan <strong>nilai data</strong> yang digunakan<br>untuk perhitungan shading.</p>
+<hr>
+<h1 id="57-jika-texture-map-tidak-tersedia">57. Jika Texture Map Tidak Tersedia</h1><p>Untuk praktikum, texture map dapat berasal dari:</p>
+<ul>
+<li>asset texture yang disediakan dosen;</li>
+<li>texture PBR legal/free yang sudah disiapkan;</li>
+<li>texture sederhana yang dibuat mahasiswa;</li>
+<li>grayscale map sederhana untuk roughness/metallic/emission.</li>
+</ul>
+<p>Jika map tertentu tidak tersedia, mahasiswa tetap wajib memahami koneksi<br>node dan dapat membuat map sederhana sendiri untuk menunjukkan konsep.</p>
+<hr>
+<h1 id="58-membuat-roughness-map-sederhana">58. Membuat Roughness Map Sederhana</h1><p>Mahasiswa dapat membuat image grayscale sederhana di aplikasi image<br>editor.</p>
+<p>Contoh:</p>
+<pre><code class="hljs language-plaintext">Left half  = dark gray
+Right half = light gray</code></pre><p>Setelah dipasang ke Roughness, surface menunjukkan dua karakter<br>kekasaran berbeda.</p>
+<p>Tujuan:</p>
+<blockquote>
+<p>membuktikan bahwa map mengontrol parameter per area.</p>
+</blockquote>
+<hr>
+<h1 id="59-membuat-metallic-map-sederhana">59. Membuat Metallic Map Sederhana</h1><p>Buat image:</p>
+<pre><code class="hljs language-plaintext">area hitam
++
+area putih</code></pre><p>Hubungkan ke Metallic.</p>
+<p>Target:</p>
+<pre><code class="hljs language-plaintext">satu bagian non-metal
++
+satu bagian metal</code></pre><hr>
+<h1 id="60-membuat-emission-map-sederhana">60. Membuat Emission Map Sederhana</h1><p>Buat mask sederhana untuk:</p>
+<ul>
+<li>LED;</li>
+<li>strip;</li>
+<li>panel;</li>
+<li>icon.</li>
+</ul>
+<p>Gunakan area kecil pada UV agar emission memiliki lokasi yang jelas.</p>
+<hr>
+<h1 id="61-texture-painting-bukan-fokus-utama">61. Texture Painting Bukan Fokus Utama</h1><p>Pertemuan ini berfokus pada:</p>
+<pre><code class="hljs language-plaintext">UV
++
+Texture Maps
++
+PBR Material</code></pre><p>Bukan pada workflow texture painting kompleks.</p>
+<p>Mahasiswa boleh membuat texture sendiri, tetapi tujuan utamanya adalah<br>memahami bagaimana map dihubungkan ke material.</p>
+<hr>
+<h1 id="62-milestone-1-model-preparation">62. Milestone 1 --- Model Preparation</h1><p>Selesaikan:</p>
+<ul>
+<li>file P10 dibuat;</li>
+<li>scale diperiksa;</li>
+<li>Apply Scale bila diperlukan;</li>
+<li>normal diperiksa;</li>
+<li>topology layak;</li>
+<li>object naming rapi.</li>
+</ul>
+<hr>
+<h1 id="63-milestone-2-mark-seam">63. Milestone 2 --- Mark Seam</h1><p>Asset utama harus mempunyai seam yang:</p>
+<ul>
+<li>dapat dijelaskan alasannya;</li>
+<li>mengikuti struktur object;</li>
+<li>menghindari area visual utama bila memungkinkan.</li>
+</ul>
+<p>Ambil screenshot seam.</p>
+<hr>
+<h1 id="64-milestone-3-unwrap">64. Milestone 3 --- Unwrap</h1><p>Lakukan:</p>
+<pre><code class="hljs language-plaintext">A
+U
+→ Unwrap</code></pre><p>Pastikan UV Island muncul di UV Editor.</p>
+<p>Ambil screenshot awal UV layout.</p>
+<hr>
+<h1 id="65-milestone-4-checker-test">65. Milestone 4 --- Checker Test</h1><p>Pasang checker.</p>
+<p>Periksa seluruh asset.</p>
+<p>Target:</p>
+<pre><code class="hljs language-plaintext">checker tidak stretched secara ekstrem
++
+ukuran relatif konsisten</code></pre><p>Jika bermasalah, kembali ke seam.</p>
+<hr>
+<h1 id="66-milestone-5-uv-island-adjustment">66. Milestone 5 --- UV Island Adjustment</h1><p>Atur:</p>
+<pre><code class="hljs language-plaintext">Move
+Rotate
+Scale
+Pack
+Margin</code></pre><p>Target:</p>
+<ul>
+<li>UV space digunakan dengan baik;</li>
+<li>island tidak overlap tanpa alasan;</li>
+<li>margin tersedia;</li>
+<li>texel density relatif konsisten.</li>
+</ul>
+<hr>
+<h1 id="67-milestone-6-base-color">67. Milestone 6 --- Base Color</h1><p>Pasang:</p>
+<pre><code class="hljs language-plaintext">Base Color Map
+→ Base Color</code></pre><p>Pastikan:</p>
+<pre><code class="hljs language-plaintext">sRGB</code></pre><p>Periksa orientasi texture pada asset.</p>
+<hr>
+<h1 id="68-milestone-7-roughness-metallic">68. Milestone 7 --- Roughness + Metallic</h1><p>Pasang kedua map.</p>
+<p>Pastikan:</p>
+<pre><code class="hljs language-plaintext">Non-Color</code></pre><p>Bandingkan hasil sebelum dan sesudah map.</p>
+<hr>
+<h1 id="69-milestone-8-normal-map">69. Milestone 8 --- Normal Map</h1><p>Pasang:</p>
+<pre><code class="hljs language-plaintext">Image Texture
+↓
+Normal Map Node
+↓
+Principled BSDF Normal</code></pre><p>Pastikan texture:</p>
+<pre><code class="hljs language-plaintext">Non-Color</code></pre><p>Periksa Strength.</p>
+<hr>
+<h1 id="70-milestone-9-emission">70. Milestone 9 --- Emission</h1><p>Tambahkan satu area emission yang relevan.</p>
+<p>Contoh:</p>
+<ul>
+<li>LED;</li>
+<li>screen;</li>
+<li>indicator;</li>
+<li>glowing strip.</li>
+</ul>
+<p>Gunakan warna dan strength secukupnya.</p>
+<hr>
+<h1 id="71-milestone-10-final-material-review">71. Milestone 10 --- Final Material Review</h1><p>Periksa:</p>
+<pre><code class="hljs language-plaintext">UV
+Base Color
+Roughness
+Metallic
+Normal
+Emission</code></pre><p>Pastikan semua koneksi node dapat dijelaskan.</p>
+<hr>
+<h1 id="72-eksperimen-wajib-1-seam-strategy">72. Eksperimen Wajib 1 --- Seam Strategy</h1><p>Pada object latihan atau backup, buat dua strategi seam berbeda.</p>
+<p>Lakukan Unwrap pada keduanya.</p>
+<p>Bandingkan:</p>
+<ul>
+<li>jumlah island;</li>
+<li>distortion;</li>
+<li>keterbacaan layout.</li>
+</ul>
+<p>Jawab:</p>
+<blockquote>
+<p>strategi mana yang lebih baik dan mengapa?</p>
+</blockquote>
+<hr>
+<h1 id="73-eksperimen-wajib-2-manual-vs-smart-uv">73. Eksperimen Wajib 2 --- Manual vs Smart UV</h1><p>Bandingkan:</p>
+<pre><code class="hljs language-plaintext">Manual Unwrap</code></pre><p>dengan:</p>
+<pre><code class="hljs language-plaintext">Smart UV Project</code></pre><p>Catat:</p>
+<ul>
+<li>jumlah island;</li>
+<li>kontrol;</li>
+<li>distortion;</li>
+<li>waktu pengerjaan;</li>
+<li>kemudahan packing.</li>
+</ul>
+<hr>
+<h1 id="74-eksperimen-wajib-3-checker-distortion">74. Eksperimen Wajib 3 --- Checker Distortion</h1><p>Temukan satu UV island.</p>
+<p>Scale hanya pada satu axis di UV Editor hingga checker terlihat<br>stretched.</p>
+<p>Kemudian kembalikan ke kondisi baik.</p>
+<p>Tujuan:</p>
+<blockquote>
+<p>memahami hubungan bentuk UV dengan texture pada surface.</p>
+</blockquote>
+<hr>
+<h1 id="75-eksperimen-wajib-4-texel-density">75. Eksperimen Wajib 4 --- Texel Density</h1><p>Buat dua island dengan ukuran sangat berbeda di UV space.</p>
+<p>Amati ukuran checker.</p>
+<p>Kemudian atur kembali agar detail relatif konsisten.</p>
+<p>Jelaskan hasilnya.</p>
+<hr>
+<h1 id="76-eksperimen-wajib-5-uv-margin">76. Eksperimen Wajib 5 --- UV Margin</h1><p>Pack island dengan margin yang layak.</p>
+<p>Bandingkan secara konseptual dengan layout yang island-nya terlalu<br>rapat.</p>
+<p>Jelaskan risiko texture bleeding.</p>
+<hr>
+<h1 id="77-eksperimen-wajib-6-base-color-solid-vs-map">77. Eksperimen Wajib 6 --- Base Color Solid vs Map</h1><p>Bandingkan:</p>
+<pre><code class="hljs language-plaintext">solid Base Color</code></pre><p>dengan:</p>
+<pre><code class="hljs language-plaintext">Base Color Map</code></pre><p>Jelaskan kelebihan texture map untuk variasi surface.</p>
+<hr>
+<h1 id="78-eksperimen-wajib-7-roughness">78. Eksperimen Wajib 7 --- Roughness</h1><p>Bandingkan:</p>
+<pre><code class="hljs language-plaintext">Roughness = 0.1
+Roughness = 0.9</code></pre><p>kemudian pasang Roughness Map.</p>
+<p>Jelaskan perbedaan:</p>
+<pre><code class="hljs language-plaintext">single value
+vs
+per-pixel/per-area control</code></pre><hr>
+<h1 id="79-eksperimen-wajib-8-metallic">79. Eksperimen Wajib 8 --- Metallic</h1><p>Bandingkan:</p>
+<pre><code class="hljs language-plaintext">Metallic = 0
+Metallic = 1</code></pre><p>kemudian gunakan Metallic Map dengan area hitam dan putih.</p>
+<p>Amati bagaimana satu material dapat memiliki karakter berbeda per area.</p>
+<hr>
+<h1 id="80-eksperimen-wajib-9-color-space">80. Eksperimen Wajib 9 --- Color Space</h1><p>Pada Roughness Map, bandingkan sementara:</p>
+<pre><code class="hljs language-plaintext">sRGB</code></pre><p>dengan:</p>
+<pre><code class="hljs language-plaintext">Non-Color</code></pre><p>Kemudian kembalikan ke:</p>
+<pre><code class="hljs language-plaintext">Non-Color</code></pre><p>Jelaskan mengapa map data seharusnya tidak diperlakukan sebagai warna<br>visual.</p>
+<hr>
+<h1 id="81-eksperimen-wajib-10-normal-map">81. Eksperimen Wajib 10 --- Normal Map</h1><p>Bandingkan:</p>
+<pre><code class="hljs language-plaintext">Normal Map OFF</code></pre><p>dan:</p>
+<pre><code class="hljs language-plaintext">Normal Map ON</code></pre><p>Amati detail shading.</p>
+<p>Periksa silhouette:</p>
+<blockquote>
+<p>apakah silhouette berubah?</p>
+</blockquote>
+<p>Jawaban konseptual harus menghubungkan Normal Map dengan shading, bukan<br>geometry nyata.</p>
+<hr>
+<h1 id="82-eksperimen-wajib-11-normal-strength">82. Eksperimen Wajib 11 --- Normal Strength</h1><p>Bandingkan beberapa nilai Strength.</p>
+<p>Pilih nilai yang terlihat masuk akal untuk asset.</p>
+<p>Jelaskan mengapa nilai paling tinggi tidak selalu paling baik.</p>
+<hr>
+<h1 id="83-eksperimen-wajib-12-emission">83. Eksperimen Wajib 12 --- Emission</h1><p>Bandingkan:</p>
+<pre><code class="hljs language-plaintext">Emission Strength rendah</code></pre><p>dan:</p>
+<pre><code class="hljs language-plaintext">Emission Strength lebih tinggi</code></pre><p>Periksa apakah emission masih menjadi aksen atau justru mendominasi<br>material.</p>
+<hr>
+<h1 id="84-tugas-utama">84. Tugas Utama</h1><p>Gunakan asset Pertemuan 9 dan buat:</p>
+<h1 id="uv-mapped-pbr-asset">UV-Mapped PBR Asset</h1><p>Requirement:</p>
+<ul>
+<li><input disabled="" type="checkbox"> asset hasil modeling P9;</li>
+<li><input disabled="" type="checkbox"> model preparation;</li>
+<li><input disabled="" type="checkbox"> Apply Scale bila diperlukan;</li>
+<li><input disabled="" type="checkbox"> normal diperiksa;</li>
+<li><input disabled="" type="checkbox"> seam manual;</li>
+<li><input disabled="" type="checkbox"> unwrap;</li>
+<li><input disabled="" type="checkbox"> UV Island yang dapat dijelaskan;</li>
+<li><input disabled="" type="checkbox"> checker test;</li>
+<li><input disabled="" type="checkbox"> distortion diperiksa;</li>
+<li><input disabled="" type="checkbox"> texel density diperiksa;</li>
+<li><input disabled="" type="checkbox"> UV packing;</li>
+<li><input disabled="" type="checkbox"> margin antar-island;</li>
+<li><input disabled="" type="checkbox"> tidak ada accidental overlap;</li>
+<li><input disabled="" type="checkbox"> material menggunakan Principled BSDF;</li>
+<li><input disabled="" type="checkbox"> Base Color;</li>
+<li><input disabled="" type="checkbox"> Roughness;</li>
+<li><input disabled="" type="checkbox"> Metallic;</li>
+<li><input disabled="" type="checkbox"> Normal Map;</li>
+<li><input disabled="" type="checkbox"> Emission;</li>
+<li><input disabled="" type="checkbox"> Base Color menggunakan sRGB;</li>
+<li><input disabled="" type="checkbox"> Roughness menggunakan Non-Color;</li>
+<li><input disabled="" type="checkbox"> Metallic menggunakan Non-Color;</li>
+<li><input disabled="" type="checkbox"> Normal menggunakan Non-Color;</li>
+<li><input disabled="" type="checkbox"> minimal dua challenge;</li>
+<li><input disabled="" type="checkbox"> node graph rapi;</li>
+<li><input disabled="" type="checkbox"> final asset dapat diperiksa pada Material Preview/Rendered View;</li>
+<li><input disabled="" type="checkbox"> file siap digunakan pada Pertemuan 11.</li>
+</ul>
+<hr>
+<h1 id="85-challenge-a-multi-material-surface">85. Challenge A --- Multi-Material Surface</h1><p>Gunakan dua material pada satu asset.</p>
+<p>Contoh:</p>
+<pre><code class="hljs language-plaintext">Body
+→ painted metal
+
+Handle
+→ rubber/plastic</code></pre><p>Tujuan:</p>
+<blockquote>
+<p>memahami bahwa satu asset dapat memiliki beberapa karakter surface.</p>
+</blockquote>
+<hr>
+<h1 id="86-challenge-b-intentional-uv-overlap">86. Challenge B --- Intentional UV Overlap</h1><p>Gunakan overlap hanya pada dua bagian identik yang memang ingin<br>menggunakan area texture sama.</p>
+<p>Dokumentasikan:</p>
+<ul>
+<li>bagian yang overlap;</li>
+<li>alasan;</li>
+<li>keuntungan;</li>
+<li>keterbatasan.</li>
+</ul>
+<hr>
+<h1 id="87-challenge-c-hero-texel-density">87. Challenge C --- Hero Texel Density</h1><p>Pilih satu area penting:</p>
+<pre><code class="hljs language-plaintext">front panel / display / logo area</code></pre><p>berikan UV area lebih besar secara sengaja.</p>
+<p>Jelaskan mengapa area tersebut membutuhkan detail lebih tinggi.</p>
+<hr>
+<h1 id="88-challenge-d-custom-emission-mask">88. Challenge D --- Custom Emission Mask</h1><p>Buat emission mask sendiri untuk:</p>
+<ul>
+<li>LED;</li>
+<li>display;</li>
+<li>warning strip;</li>
+<li>robot eye.</li>
+</ul>
+<p>Pastikan hanya area yang direncanakan yang emissive.</p>
+<hr>
+<h1 id="89-challenge-e-custom-roughness-variation">89. Challenge E --- Custom Roughness Variation</h1><p>Buat Roughness Map sederhana yang memberikan:</p>
+<pre><code class="hljs language-plaintext">clean painted area
++
+rough/worn area</code></pre><p>Tanpa mengubah geometry.</p>
+<hr>
+<h1 id="90-challenge-f-metal-painted-surface">90. Challenge F --- Metal + Painted Surface</h1><p>Buat satu material yang mempunyai:</p>
+<pre><code class="hljs language-plaintext">painted non-metal area
++
+exposed metallic area</code></pre><p>Gunakan Metallic Map untuk membedakannya.</p>
+<hr>
+<h1 id="91-challenge-g-uv-optimization">91. Challenge G --- UV Optimization</h1><p>Rapikan UV layout dengan target:</p>
+<ul>
+<li>ruang kosong minimum yang wajar;</li>
+<li>margin tetap aman;</li>
+<li>orientasi island mudah dibaca;</li>
+<li>texel density konsisten.</li>
+</ul>
+<p>Dokumentasikan before/after.</p>
+<hr>
+<h1 id="92-challenge-h-normal-detail">92. Challenge H --- Normal Detail</h1><p>Gunakan Normal Map untuk menambahkan detail kecil yang tidak perlu<br>dibuat sebagai geometry.</p>
+<p>Contoh:</p>
+<ul>
+<li>fine scratches;</li>
+<li>small grooves;</li>
+<li>embossed detail.</li>
+</ul>
+<p>Jelaskan mengapa detail tersebut lebih efisien sebagai Normal Map<br>daripada geometry.</p>
+<hr>
+<h1 id="93-debugging-texture-tidak-muncul">93. Debugging --- Texture Tidak Muncul</h1><p>Periksa:</p>
+<ol>
+<li>material sudah assigned?;</li>
+<li>Image Texture sudah dibuka?;</li>
+<li>node sudah terhubung?;</li>
+<li>object mempunyai UV?;</li>
+<li>viewport berada pada Material Preview/Rendered?;</li>
+<li>file texture masih tersedia?;</li>
+<li>UV berada pada area yang benar?</li>
+</ol>
+<hr>
+<h1 id="94-debugging-texture-stretched">94. Debugging --- Texture Stretched</h1><p>Periksa:</p>
+<ul>
+<li>seam;</li>
+<li>unwrap;</li>
+<li>bentuk UV Island;</li>
+<li>checker;</li>
+<li>scale island;</li>
+<li>geometry.</li>
+</ul>
+<p>Solusi utama bukan mengganti texture, tetapi memperbaiki UV.</p>
+<hr>
+<h1 id="95-debugging-checker-berbeda-ukuran">95. Debugging --- Checker Berbeda Ukuran</h1><p>Ini menunjukkan texel density berbeda.</p>
+<p>Periksa scale UV Island.</p>
+<p>Jika tidak disengaja, sesuaikan scale island agar checker relatif<br>konsisten.</p>
+<hr>
+<h1 id="96-debugging-terlalu-banyak-uv-island">96. Debugging --- Terlalu Banyak UV Island</h1><p>Penyebab:</p>
+<ul>
+<li>seam terlalu banyak;</li>
+<li>Smart UV menghasilkan banyak potongan;</li>
+<li>topology kompleks.</li>
+</ul>
+<p>Evaluasi apakah beberapa island seharusnya tetap terhubung.</p>
+<hr>
+<h1 id="97-debugging-uv-island-overlap">97. Debugging --- UV Island Overlap</h1><p>Jika overlap tidak disengaja:</p>
+<ul>
+<li>pilih island;</li>
+<li>pindahkan;</li>
+<li>scale;</li>
+<li>Pack Islands ulang.</li>
+</ul>
+<p>Jika overlap disengaja, dokumentasikan alasannya.</p>
+<hr>
+<h1 id="98-debugging-roughness-terlihat-salah">98. Debugging --- Roughness Terlihat Salah</h1><p>Periksa:</p>
+<pre><code class="hljs language-plaintext">Color Space = Non-Color</code></pre><p>dan koneksi:</p>
+<pre><code class="hljs language-plaintext">Image Texture
+→ Roughness</code></pre><p>Pastikan image memang Roughness Map, bukan map dengan konvensi berbeda<br>yang belum disesuaikan.</p>
+<hr>
+<h1 id="99-debugging-metallic-tidak-terlihat-jelas">99. Debugging --- Metallic Tidak Terlihat Jelas</h1><p>Periksa:</p>
+<ul>
+<li>Metallic Map;</li>
+<li>Non-Color;</li>
+<li>lighting/environment;</li>
+<li>Roughness;</li>
+<li>apakah area map memang putih/metal.</li>
+</ul>
+<p>Material metal sangat bergantung pada apa yang direfleksikan.</p>
+<hr>
+<h1 id="100-debugging-normal-map-tampak-salah">100. Debugging --- Normal Map Tampak Salah</h1><p>Periksa:</p>
+<pre><code class="hljs language-plaintext">Image Texture = Non-Color</code></pre><p>dan harus melalui:</p>
+<pre><code class="hljs language-plaintext">Normal Map Node</code></pre><p>bukan langsung ke input Normal.</p>
+<p>Periksa juga Strength.</p>
+<hr>
+<h1 id="101-debugging-emission-tidak-terlihat">101. Debugging --- Emission Tidak Terlihat</h1><p>Periksa:</p>
+<ul>
+<li>input emission;</li>
+<li>warna;</li>
+<li>strength;</li>
+<li>emission map/mask;</li>
+<li>area UV;</li>
+<li>mode viewport/render.</li>
+</ul>
+<p>Emission membuat surface emissive; tampilan efek cahaya di sekitarnya<br>juga bergantung pada konfigurasi render/scene yang akan diperdalam pada<br>pertemuan berikutnya.</p>
+<hr>
+<h1 id="102-debugging-texture-hilang-saat-file-dipindah">102. Debugging --- Texture Hilang Saat File Dipindah</h1><p>Texture image adalah file eksternal kecuali dipack ke <code class="inline-code inline-code-variable">.blend</code>.</p>
+<p>Untuk pengumpulan, simpan texture dalam folder project yang jelas.</p>
+<p>Jangan hanya mengandalkan lokasi acak pada komputer.</p>
+<hr>
+<h1 id="103-pack-resources-opsional-tetapi-disarankan">103. Pack Resources --- Opsional tetapi Disarankan</h1><p>Untuk mengurangi risiko missing texture, Blender menyediakan mekanisme<br>untuk memasukkan resource eksternal ke file <code class="inline-code inline-code-variable">.blend</code>.</p>
+<p>Jika digunakan, tetap simpan folder texture asli sebagai dokumentasi.</p>
+<p>Tujuan utama:</p>
+<blockquote>
+<p>file dapat dibuka kembali tanpa kehilangan asset penting.</p>
+</blockquote>
+<hr>
+<h1 id="104-test-case">104. Test Case</h1><pre><code class="hljs language-plaintext">No. Pengujian           Hasil yang Diharapkan</code></pre><hr>
+<pre><code class="hljs language-plaintext">  1 Model preparation   Geometry siap UV
+  2 Apply Scale         Scale layak/konsisten
+  3 Seam                Edge potong terencana
+  4 Unwrap              UV Islands terbentuk
+  5 Checker             Distortion dapat dievaluasi
+  6 Texel density       Detail relatif konsisten
+  7 UV packing          Area UV digunakan efisien
+  8 Margin              Islands tidak terlalu rapat
+  9 Overlap             Tidak ada overlap tak disengaja
+ 10 Principled BSDF     Material aktif
+ 11 Base Color          Warna/map tampil
+ 12 Roughness           Kekasaran berubah
+ 13 Metallic            Area metal/non-metal bekerja
+ 14 Normal              Detail shading terlihat
+ 15 Emission            Area emissive bekerja
+ 16 Color space         Map warna/data tepat
+ 17 Node graph          Koneksi dapat dibaca
+ 18 Texture path        File tidak missing
+ 19 Final review        Asset tampak konsisten
+ 20 Reopen file         Material tetap berfungsi</code></pre><hr>
+<h1 id="105-pertanyaan-pemahaman">105. Pertanyaan Pemahaman</h1><ol>
+<li>Apa fungsi material?</li>
+<li>Apa fungsi Principled BSDF?</li>
+<li>Apa itu texture?</li>
+<li>Mengapa texture bukan hanya Base Color?</li>
+<li>Apa itu UV Mapping?</li>
+<li>Mengapa menggunakan U dan V?</li>
+<li>Apa itu UV space?</li>
+<li>Apa hubungan face 3D dengan UV face?</li>
+<li>Apa itu seam?</li>
+<li>Mengapa seam diperlukan?</li>
+<li>Di mana seam sebaiknya ditempatkan?</li>
+<li>Apa itu unwrap?</li>
+<li>Apa itu UV Island?</li>
+<li>Apa yang menentukan jumlah UV Island?</li>
+<li>Apa itu UV distortion?</li>
+<li>Bagaimana checker membantu mendeteksi distortion?</li>
+<li>Apa itu texel density?</li>
+<li>Mengapa texel density perlu konsisten?</li>
+<li>Kapan texel density boleh lebih tinggi?</li>
+<li>Apa fungsi Pack Islands?</li>
+<li>Mengapa UV Island memerlukan margin?</li>
+<li>Apa risiko margin terlalu kecil?</li>
+<li>Apa itu overlapping UV?</li>
+<li>Kapan UV overlap boleh digunakan?</li>
+<li>Apa perbedaan Manual Unwrap dan Smart UV Project?</li>
+<li>Apa fungsi Image Texture node?</li>
+<li>Apa fungsi Base Color?</li>
+<li>Apa fungsi Base Color Map?</li>
+<li>Apa fungsi Roughness?</li>
+<li>Apa arti Roughness mendekati 0?</li>
+<li>Apa arti Roughness mendekati 1?</li>
+<li>Apa fungsi Roughness Map?</li>
+<li>Apa fungsi Metallic?</li>
+<li>Apa arti Metallic 0?</li>
+<li>Apa arti Metallic 1?</li>
+<li>Apa fungsi Metallic Map?</li>
+<li>Apa itu PBR?</li>
+<li>Apa fungsi Normal pada shading?</li>
+<li>Apa fungsi Normal Map?</li>
+<li>Mengapa Normal Map tidak mengubah silhouette?</li>
+<li>Mengapa Normal Map harus melalui Normal Map node?</li>
+<li>Apa fungsi Strength pada Normal Map node?</li>
+<li>Apa itu color space?</li>
+<li>Mengapa Base Color menggunakan sRGB?</li>
+<li>Mengapa Roughness menggunakan Non-Color?</li>
+<li>Mengapa Metallic menggunakan Non-Color?</li>
+<li>Mengapa Normal Map menggunakan Non-Color?</li>
+<li>Apa fungsi Emission?</li>
+<li>Apa fungsi Emission Map?</li>
+<li>Bagaimana UV, texture map, dan Principled BSDF membentuk PBR<br>surface?</li>
+</ol>
+<hr>
+<h1 id="106-pertanyaan-analisis">106. Pertanyaan Analisis</h1><h2 id="a-seam">A --- Seam</h2><p>Sebuah cylinder hanya di-unwrap tanpa seam vertikal yang sesuai.</p>
+<p>Masalah apa yang mungkin muncul dan mengapa?</p>
+<h2 id="b-checker">B --- Checker</h2><p>Checker pada bagian depan terlihat kotak, tetapi pada bagian samping<br>terlihat memanjang.</p>
+<p>Apa yang dapat disimpulkan?</p>
+<h2 id="c-texel-density">C --- Texel Density</h2><p>Front panel mendapat UV area dua kali lebih besar daripada bagian<br>belakang.</p>
+<p>Kapan keputusan ini masuk akal?</p>
+<h2 id="d-roughness">D --- Roughness</h2><p>Mengapa satu nilai Roughness tidak cukup jika object mempunyai area cat<br>halus dan area kotor/kasar?</p>
+<h2 id="e-metallic">E --- Metallic</h2><p>Mengapa kayu seharusnya tidak diperlakukan seperti metal hanya agar<br>terlihat lebih reflektif?</p>
+<h2 id="f-normal-map">F --- Normal Map</h2><p>Mengapa scratch kecil sering lebih tepat dibuat dengan Normal Map<br>daripada menambah geometry?</p>
+<h2 id="g-color-space">G --- Color Space</h2><p>Apa masalah konseptual jika Roughness Map diperlakukan sebagai warna<br>visual?</p>
+<h2 id="h-pipeline">H --- Pipeline</h2><p>Mengapa asset dengan UV dan PBR material yang baik masih memerlukan<br>lighting yang baik pada Pertemuan 11?</p>
+<hr>
+<h1 id="107-dokumentasi-wajib">107. Dokumentasi Wajib</h1><p>Ambil screenshot:</p>
+<pre><code class="hljs language-plaintext">1. Asset sebelum UV
+2. Marked Seam
+3. Initial UV Unwrap
+4. Checker Test
+5. Final UV Layout
+6. Principled BSDF Node Graph
+7. Base Color + Roughness + Metallic
+8. Normal Map
+9. Emission
+10. Final Material</code></pre><p>Screenshot harus cukup jelas untuk menunjukkan proses, bukan hanya hasil<br>akhir.</p>
+<hr>
+<h1 id="108-struktur-pengumpulan">108. Struktur Pengumpulan</h1><pre><code class="hljs language-plaintext">P10_NRP_Nama/
+├── P10_NRP_Nama.blend
+├── textures/
+│   ├── ...
+├── screenshots/
+│   ├── 01_model.png
+│   ├── 02_seam.png
+│   ├── 03_uv.png
+│   ├── 04_checker.png
+│   ├── 05_nodes.png
+│   └── 06_final.png
+└── README.md</code></pre><hr>
+<h1 id="109-isi-readme">109. Isi README</h1><p>Tuliskan:</p>
+<pre><code class="hljs language-plaintext">Nama
+NRP
+Nama Asset
+Deskripsi Asset
+Strategi Seam
+Jumlah/jenis UV Island utama
+Masalah UV yang ditemukan
+Cara memperbaiki distortion
+Strategi Texel Density
+Texture Maps yang Digunakan
+Color Space Setiap Map
+Bagian Metal
+Bagian Non-Metal
+Bagian Emission
+Normal Detail
+Challenge yang Dikerjakan
+Kendala
+Solusi</code></pre><hr>
+<h1 id="110-checklist-pengumpulan">110. Checklist Pengumpulan</h1><ul>
+<li><input disabled="" type="checkbox"> file <code class="inline-code inline-code-variable">.blend</code> tersedia;</li>
+<li><input disabled="" type="checkbox"> texture tidak missing;</li>
+<li><input disabled="" type="checkbox"> model berasal dari P9 atau setara;</li>
+<li><input disabled="" type="checkbox"> scale diperiksa;</li>
+<li><input disabled="" type="checkbox"> normal diperiksa;</li>
+<li><input disabled="" type="checkbox"> seam manual tersedia;</li>
+<li><input disabled="" type="checkbox"> unwrap dilakukan;</li>
+<li><input disabled="" type="checkbox"> UV Island dapat dijelaskan;</li>
+<li><input disabled="" type="checkbox"> checker test dilakukan;</li>
+<li><input disabled="" type="checkbox"> distortion diperiksa;</li>
+<li><input disabled="" type="checkbox"> texel density diperiksa;</li>
+<li><input disabled="" type="checkbox"> UV packing rapi;</li>
+<li><input disabled="" type="checkbox"> margin tersedia;</li>
+<li><input disabled="" type="checkbox"> overlap hanya jika disengaja;</li>
+<li><input disabled="" type="checkbox"> Principled BSDF digunakan;</li>
+<li><input disabled="" type="checkbox"> Base Color digunakan;</li>
+<li><input disabled="" type="checkbox"> Roughness digunakan;</li>
+<li><input disabled="" type="checkbox"> Metallic digunakan;</li>
+<li><input disabled="" type="checkbox"> Normal Map digunakan;</li>
+<li><input disabled="" type="checkbox"> Emission digunakan;</li>
+<li><input disabled="" type="checkbox"> color space tepat;</li>
+<li><input disabled="" type="checkbox"> node graph rapi;</li>
+<li><input disabled="" type="checkbox"> minimal dua challenge;</li>
+<li><input disabled="" type="checkbox"> screenshot proses lengkap;</li>
+<li><input disabled="" type="checkbox"> README lengkap;</li>
+<li><input disabled="" type="checkbox"> final asset siap Pertemuan 11.</li>
+</ul>
+<hr>
+<h1 id="111-refleksi-praktikum">111. Refleksi Praktikum</h1><p>Tuliskan 5--8 kalimat mengenai:</p>
+<ol>
+<li>bagian tersulit saat menentukan seam;</li>
+<li>manfaat checker texture;</li>
+<li>masalah distortion yang ditemukan;</li>
+<li>bagaimana texel density diperbaiki;</li>
+<li>perbedaan Base Color dan Roughness Map;</li>
+<li>pengaruh Metallic;</li>
+<li>fungsi Normal Map;</li>
+<li>penggunaan Emission.</li>
+</ol>
+<hr>
+<h1 id="112-hubungan-dengan-pertemuan-11">112. Hubungan dengan Pertemuan 11</h1><p>Hasil praktikum:</p>
+<pre><code class="hljs language-plaintext">Modeled Asset
++
+UV
++
+PBR Material
++
+Texture Maps</code></pre><p>akan menjadi input:</p>
+<pre><code class="hljs language-plaintext">Lighting
++
+Camera
++
+Rendering</code></pre><p>Material tidak dapat dinilai secara terpisah dari cahaya.</p>
+<p>Pada Pertemuan 11 mahasiswa akan mempelajari bagaimana pencahayaan dan<br>kamera menampilkan karakter PBR surface secara lebih lengkap.</p>
+<hr>
+<h1 id="113-ringkasan-praktikum">113. Ringkasan Praktikum</h1><p>Pipeline:</p>
+<pre><code class="hljs language-plaintext">3D Model
+↓
+Apply Scale
+↓
+Mark Seam
+↓
+Unwrap
+↓
+UV Islands
+↓
+Checker
+↓
+Distortion Review
+↓
+Texel Density
+↓
+Pack + Margin
+↓
+Principled BSDF
+↓
+Base Color
++
+Roughness
++
+Metallic
++
+Normal
++
+Emission
+↓
+PBR Surface</code></pre><p>Konsep penting:</p>
+<pre><code class="hljs language-plaintext">Seam
+→ menentukan cara mesh dibuka
+
+UV Island
+→ representasi kelompok face di 2D
+
+Checker
+→ alat evaluasi UV
+
+Texel Density
+→ konsistensi detail texture
+
+Base Color
+→ warna utama
+
+Roughness
+→ karakter kasar/halus
+
+Metallic
+→ metal/non-metal
+
+Normal Map
+→ detail shading tanpa menambah silhouette
+
+Emission
+→ surface emissive</code></pre><p>Target akhir:</p>
+<h1 id="uv-mapped-pbr-asset">UV-Mapped PBR Asset</h1><p>yang siap masuk ke tahap:</p>
+<h1 id="blender-lighting-camera-rendering">Blender Lighting, Camera &amp; Rendering</h1></article></section></div></div></div></main></div></div></div>
+
+
+</body></html>
